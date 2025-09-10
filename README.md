@@ -6,9 +6,11 @@
 - Python 3.10+（推奨 3.11）
 - Windows / macOS / Linux
 
+
 ## セットアップ（任意）
-```bash
+```powershell
 # Windows PowerShell
 .\.venv\Scripts\Activate.ps1
 python -m pip install -U pip
 python -m pip install -r requirements.txt
+```
